@@ -1,0 +1,13 @@
+{
+  "name": "elora-luxury-gifting-concept",
+  "version": "1.0.0",
+  "description": "Premium Gifting Concept Mockup Suite for Mr Roses Australia",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
